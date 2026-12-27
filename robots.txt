@@ -1,0 +1,26 @@
+# Robots policy for Roast & Ritual
+# Replace https://roast-and-ritual.netlify.app below once your custom domain or final Netlify URL is active.
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search and generative engine crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://roast-and-ritual.netlify.app/sitemap.xml

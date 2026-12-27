@@ -1,0 +1,6 @@
+# RFC 9116 Security Disclosure Policy for Roast & Ritual
+# Swap the placeholder domain in Canonical if deploying to a custom domain.
+Contact: mailto:security@roastandritual.com
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://roast-and-ritual.netlify.app/.well-known/security.txt

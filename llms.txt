@@ -1,0 +1,60 @@
+# ROAST & RITUAL
+
+> Luxury artisanal coffee roastery, all-day brunch kitchen, and French viennoiserie house crafted slow and roasted deep. Estd. 2024 in Bengaluru.
+
+<!-- Note: Swap https://roast-and-ritual.netlify.app below once your custom domain or final Netlify URL is active. -->
+- Website: https://roast-and-ritual.netlify.app/
+- Location: 74, Heritage Lane, Cafe District, Bengaluru, India
+- Opening Hours: Open Daily, 8:00 AM – 11:00 PM
+- Price Range: ₹₹ (Indian Rupees; 5% GST calculated on platter & drink orders)
+- Seating Zones: Sunlit Atrium, Reading Alcove, Roastery Counter
+- Email Concierge: mailto:hello@roastandritual.com
+- WhatsApp Ordering & Table Concierge: https://wa.me/918287030356
+
+## Philosophy & Craft
+Roast & Ritual pairs small-batch single-origin coffee sourced from Chikmagalur estates and Ethiopian Yirgacheffe with 27-layer French AOP butter viennoiserie baked fresh every morning at 8:00 AM. Guests can explore dishes via an interactive walnut Lazy Susan wheel, compose custom platters in real time, flip through a 3D tasting menu book, and compare 92°C hot extractions against 18-hour cold brew.
+
+## Menu & Exact Pricing (₹)
+
+### Brews & Cold Infusions
+- **Artisanal Flat White** — ₹220 (Velvety microfoam, double ristretto, toasted hazelnut notes)
+- **Single-Origin V60 Pour-Over** — ₹240 (Hand-brewed Chikmagalur or Ethiopian Yirgacheffe estate roast)
+- **Velvet Cortado** — ₹200 (Equal parts double espresso and textured warm milk)
+- **Iced Cold Brew** — ₹260 (18-hour single-origin steep, orange peel aroma, silky finish)
+- **Iced Matcha Latte** — ₹270 (Uji ceremonial matcha whisked over oat milk and crystal ice)
+- **Nitro Cold Brew Tonic** — ₹290 (Crisp botanical tonic infused with slow-steeped espresso)
+
+### Signature Pours
+- **Iced Spanish Latte** — ₹310 (House Favorite: Sweetened condensed milk, double espresso swirl, Madagascar vanilla cold foam)
+- **Salted Caramel Affogato** — ₹340 (Dessert Pour: Hot single-origin espresso poured over Madagascar vanilla gelato & sea-salt caramel)
+- **Cold Brew Tonic** — ₹290 (Limited Batch: 18-hour Chikmagalur cold brew, botanical sparkling tonic, charred orange & rosemary)
+
+### All-Day Brunch & Tartines
+- **Avocado Sourdough Toast** — ₹320 (48-hour wild-fermented sourdough, smashed Haas avocado, chili flakes, microgreens)
+- **Poached Eggs & Avocado Sourdough** — ₹360 (Artisan sourdough layered with softly poached eggs & avocado)
+- **Truffle Wild Mushroom Tartine** — ₹380 (Seared forest mushrooms over toasted wild sourdough)
+- **Burrata & Roasted Heirloom Tomato** — ₹410 (Creamy burrata with blistered heirloom tomatoes)
+- **Caramelised Onion & Gruyère Brioche** — ₹340 (Toasted butter brioche folded with melted Gruyère)
+
+### Boulangerie & Patisserie
+- **Golden Almond Croissant** — ₹240 (27-layer French butter lamination baked fresh daily with roasted almond frangipane)
+- **Pain au Chocolat** — ₹220 (Crisp caramelized pastry folded around 70% dark Belgian chocolate batons)
+- **Espresso Tiramisu** — ₹280 (Mascarpone sabayon, espresso-soaked savoiardi, Valrhona cocoa dust)
+- **Raspberry Pistachio Tart** — ₹290 (Crisp almond shell, roasted Sicilian pistachio cream, fresh raspberries)
+- **Burnt Basque Cheesecake** — ₹330 (Caramelized crust with delicate custardy center)
+
+## Live Table Builder & Unified WhatsApp Ordering
+Visitors can curate up to six distinct plates onto the interactive walnut tray inside "Set Your Own Table" (`/#table-builder`), apply one-tap Chef Quick Pairings (Morning Ritual, Sweet Escape, Artisan Brunch), and combine them effortlessly with unlimited Signature Pours (`/#signatures`). A unified receipt computes combined Subtotal, 5% GST, and Grand Total in real time, then sends one formatted order message to Roast & Ritual's WhatsApp (`+91 82870 30356`).
+
+## Reservations
+Guests can reserve tables online at `/#reserve` by choosing date, party size (1–8 guests), seating zone (`Sunlit Atrium`, `Reading Alcove`, or `Roastery Counter`), and time slot (`09:00 AM • Morning`, `12:30 PM • Brunch`, `05:30 PM • Sunset`, or `08:30 PM • Vinyl Night`). Submitting generates a confirmation code (`RR-2026-XXX`) with a pre-filled WhatsApp confirmation link.
+
+## Key Page Sections
+- Hero Dish Wheel: https://roast-and-ritual.netlify.app/#the-wheel
+- Set Your Own Table Platter Builder: https://roast-and-ritual.netlify.app/#table-builder
+- Space & Interiors Gallery: https://roast-and-ritual.netlify.app/#ritual-gallery
+- 3D Interactive Menu Book: https://roast-and-ritual.netlify.app/#menu-book
+- Signature Pours & Dual Marquee: https://roast-and-ritual.netlify.app/#signatures
+- Fire vs Frost Pour Comparison: https://roast-and-ritual.netlify.app/#hot-vs-cold
+- Table Reservations: https://roast-and-ritual.netlify.app/#reserve
+- Frequently Asked Questions: https://roast-and-ritual.netlify.app/#faq
